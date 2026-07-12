@@ -1,4 +1,4 @@
-# Zimeiti Article
+# AI Article
 
 An Obsidian plugin for content creators to extract article writing style from reference notes and generate new articles in the same style.
 
